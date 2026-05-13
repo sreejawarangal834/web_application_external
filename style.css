@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f4f6f8;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
